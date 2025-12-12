@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cardápio - Eufrasinho Esfirra Delivery</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; background: linear-gradient(135deg, #f5f7fa 0%, #e4e7f4 100%); color: #333; }
+        header { background: linear-gradient(135deg, #d32f2f 0%, #b71c1c 100%); color: white; padding: 20px; text-align: center; }
+        .logo { font-size: 32px; font-weight: bold; margin-bottom: 10px; }
+        .whatsapp { font-size: 18px; background: rgba(255,255,255,0.2); padding: 10px 20px; border-radius: 25px; display: inline-block; }
+        .container { max-width: 800px; margin: 0 auto; padding: 20px; }
+        .category { margin-bottom: 40px; }
+        .category h2 { color: #d32f2f; border-bottom: 3px solid #d32f2f; padding-bottom: 10px; margin-bottom: 20px; }
+        .item { background: white; padding: 20px; margin-bottom: 15px; border-radius: 12px; box-shadow: 0 3px 10px rgba(0,0,0,0.05); display: flex; justify-content: space-between; align-items: center; transition: transform 0.3s; }
+        .item:hover { transform: translateY(-3px); box-shadow: 0 5px 15px rgba(0,0,0,0.1); }
+        .item-info h3 { color: #d32f2f; margin-bottom: 5px; }
+        .item-info p { color: #666; font-size: 14px; }
+        .item-price { font-size: 24px; font-weight: bold; color: #388e3c; }
+        .order-btn { background: linear-gradient(135deg, #25d366 0%, #128c7e 100%); color: white; padding: 12px 30px; border: none; border-radius: 25px; font-size: 16px; font-weight: bold; cursor: pointer; position: fixed; bottom: 20px; right: 20px; box-shadow: 0 4px 6px rgba(0,0,0,0.1); animation: pulse 2s infinite; }
+        @keyframes pulse { 0% { transform: scale(1); } 50% { transform: scale(1.05); } 100% { transform: scale(1); } }
+        .footer { text-align: center; margin-top: 50px; padding: 20px; background: white; border-radius: 12px; box-shadow: 0 3px 10px rgba(0,0,0,0.05); }
+        @media (max-width: 600px) { .item { flex-direction: column; text-align: center; } .item-price { margin-top: 10px; } }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="logo">🥙 Eufrasinho Esfirra Delivery</div>
+        <div class="whatsapp">📱 Faça seu pedido: 89 99461-9635</div>
+    </header>
+
+    <div class="container">
+        <!-- CATEGORIA: ESFIRRRAS SALGADAS -->
+        <div class="category">
+            <h2>🥙 Esfirras Salgadas</h2>
+            
+            <div class="item">
+                <div class="item-info">
+                    <h3>Esfirra de Carne</h3>
+                    <p>Recheio suculento de carne moída com temperos especiais</p>
+                </div>
+                <div class="item-price">R$ 8,00</div>
+            </div>
+
+            <div class="item">
+                <div class="item-info">
+                    <h3>Esfirra de Queijo</h3>
+                    <p>Queijo mussarela derretido com orégano</p>
+                </div>
+                <div class="item-price">R$ 7,00</div>
+            </div>
+
+            <div class="item">
+                <div class="item-info">
+                    <h3>Esfirra de Calabresa</h3>
+                    <p>Calabresa picante com cebola e queijo</p>
+                </div>
+                <div class="item-price">R$ 8,50</div>
+            </div>
+
+            <div class="item">
+                <div class="item-info">
+                    <h3>Esfirra de Frango</h3>
+                    <p>Frango desfiado com catupiry</p>
+                </div>
+                <div class="item-price">R$ 8,00</div>
+            </div>
+
+            <div class="item">
+                <div class="item-info">
+                    <h3>Esfirra de Pizza</h3>
+                    <p>Molho de tomate, mussarela e pepperoni</p>
+                </div>
+                <div class="item-price">R$ 9,00</div>
+            </div>
+        </div>
+
+        <!-- CATEGORIA: ESFIRRRAS DOCES -->
+        <div class="category">
+            <h2>🍬 Esfirras Doces</h2>
+            
+            <div class="item">
+                <div class="item-info">
+                    <h3>Esfirra de Chocolate</h3>
+                    <p>Chocolate cremoso com granulado</p>
+                </div>
+                <div class="item-price">R$ 7,50</div>
+            </div>
+
+            <div class="item">
+                <div class="item-info">
+                    <h3>Esfirra de Romeu e Julieta</h3>
+                    <p>Queijo com goiabada</p>
+                </div>
+                <div class="item-price">R$ 8,00</div>
+            </div>
+
+            <div class="item">
+                <div class="item-info">
+                    <h3>Esfirra de Beijinho</h3>
+                    <p>Coco fresco com leite condensado</p>
+                </div>
+                <div class="item-price">R$ 7,50</div>
+            </div>
+        </div>
+
+        <!-- CATEGORIA: BEBIDAS -->
+        <div class="category">
+            <h2>🥤 Bebidas</h2>
+            
+            <div class="item">
+                <div class="item-info">
+                    <h3>Refrigerante Lata</h3>
+                    <p>Coca-Cola, Guaraná, Fanta Uva/Laranja</p>
+                </div>
+                <div class="item-price">R$ 6,00</div>
+            </div>
+
+            <div class="item">
+                <div class="item-info">
+                    <h3>Água Mineral</h3>
+                    <p>Com ou sem gás</p>
+                </div>
+                <div class="item-price">R$ 4,00</div>
+            </div>
+
+            <div class="item">
+                <div class="item-info">
+                    <h3>Suco Natural</h3>
+                    <p>Laranja, abacaxi, maracujá</p>
+                </div>
+                <div class="item-price">R$ 8,00</div>
+            </div>
+        </div>
+
+        <div class="footer">
+            <h3>📍 Endereço</h3>
+            <p>Seu endereço completo aqui - Bairro, Cidade</p>
+            <h3 style="margin-top: 20px;">🕐 Horário de Funcionamento</h3>
+            <p>Segunda a Sábado: 18h às 23h<br>Domingo: 17h às 22h</p>
+        </div>
+    </div>
+
+    <button class="order-btn" onclick="window.open('https://wa.me/5588994619635?text=Olá!%20Quero%20fazer%20um%20pedido!', '_blank')">
+        🛒 Fazer Pedido
+    </button>
+</body>
+</html>
